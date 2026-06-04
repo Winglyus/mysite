@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты | TimeZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="nav-btn">Главная</a>
+            <a href="catalog.html" class="nav-btn">Каталог</a>
+            <a href="gallery.html" class="nav-btn">Галерея</a>
+            <a href="contacts.html" class="nav-btn">Контакты</a>
+        </nav>
+
+        <h1>Свяжитесь с нами</h1>
+        <p style="text-align: center;">Бутик TimeZone, персональная примерка и консультация — мы всегда рядом.</p>
+
+        <div class="form-card">
+            <h2>Запрос на подбор часов</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required placeholder="Алексей">
+                </div>
+                <div class="form-group">
+                    <label for="email">Электронная почта</label>
+                    <input type="email" id="email" name="email" required placeholder="alex@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Какая модель вас интересует?</label>
+                    <textarea id="message" rows="4" placeholder="Напишите название модели, бюджет, предпочтения по материалу..."></textarea>
+                </div>
+                <button type="submit" class="submit-btn" style="width: 100%;">Отправить запрос</button>
+            </form>
+        </div>
+
+        <h2>Наши контакты</h2>
+        <div style="display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center; text-align: center;">
+            <div style="flex: 1; min-width: 200px;">
+                <h3>Шоурум</h3>
+                <p>Москва, ул. Пречистенка, 12<br>Ежедневно 11:00 – 21:00</p>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+                <h3>Контакты</h3>
+                <p>+7 (495) 123-45-67<br>info@timezone.ru</p>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+                <h3>Сервисный центр</h3>
+                <p>Пн–Пт 10:00 – 19:00<br>Предварительная запись обязательна</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
